@@ -87,6 +87,10 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
           ListTile(
             leading:  Icon(Icons.task, color: Colors.teal),
             title: Text('Tasks'),
+            onTap: (){
+              Navigator.pop(context);
+              Navigator.pushNamed(context, '/manage_tasks');
+            },
           ),
         ],
       ),
